@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shhh... the secret gift</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="bear.svg">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shhh... can you keep a secret?</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="bear.svg">
 <style>
 @font-face{font-family:Lil;src:url(lilita.woff2);font-display:swap}@font-face{font-family:Fre;src:url(fredoka.woff2);font-weight:600;font-display:swap}
 :root{--n:#1f2560;--y:#ffd257;--r:#c92a35;--l:#c6cdf7}*{box-sizing:border-box;min-width:0}
@@ -21,24 +21,21 @@ h1{font-size:clamp(76px,19vw,150px);color:var(--y)}header p{max-width:25em;font-
 #locks{background:var(--y)}#locks .in{padding-inline:0}#locks h2,#locks .in>p{padding-inline:20px}
 .row{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 20px 16px;scroll-padding:20px}.row figure{flex:0 0 min(70vw,238px);margin:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px}
 .ph{position:relative;border:9px solid #0d0f24;border-radius:34px;overflow:hidden;background:#1b2052;aspect-ratio:585/1155}.ph>img{width:100%}.ph .lid{font-size:23px}figcaption b{display:block;font:400 27px/1.1 Lil,system-ui,sans-serif}
+.scan{display:grid;grid-template-columns:auto 1fr;gap:32px 64px;align-items:center}.scan p{margin-top:14px;font-size:21px}.card{justify-self:center;background:#fffdf8;border:12px solid var(--n);border-radius:38px;padding:24px 30px;display:flex;flex-direction:column;align-items:center;gap:16px;transform:rotate(-3deg);box-shadow:0 10px 0 #a4adec;font:400 32px/1 Lil,system-ui,sans-serif}.card b{font-weight:400;font-size:54px;color:var(--r)}
 footer{background:var(--r);color:#fff;text-align:center}footer .in{display:flex;flex-direction:column;align-items:center;gap:24px}
-@media(max-width:720px){.s{opacity:.45;animation:none}.step{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}.in{padding-block:48px}}
+@media(max-width:720px){.scan{grid-template-columns:1fr}.s{opacity:.45;animation:none}.step{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}.in{padding-block:48px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 </style></head><body>
 <header><div id="sky" aria-hidden="true"></div><div class="in">
 <button id="bear" aria-label="Boop the bear"><img src="bear.svg" alt="A bear in a Santa hat holding a finger to his lips" width="270" height="280"></button>
-<h1>Shhh...</h1><p>There's a gift in the pile that's hiding something. Only those who hold it may know its secret.</p><p id="say" aria-live="polite">Go on, boop the bear.</p><a class="btn" href="../">Play the puzzles</a></div></header>
+<h1>Shhh...</h1><p>We're hiding something. Three little puzzles stand between you and the secret.</p><p id="say" aria-live="polite">Go on, boop the bear.</p><a class="btn" href="../">Play the puzzles</a></div></header>
 <svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V26Q75 0 150 26T300 26 450 26 600 26 750 26 900 26 1050 26 1200 26V46Z" fill="#c6cdf7"/></svg>
-<main><section class="in"><h2>How the secret travels</h2>
-<div class="step"><div class="pic"><img src="gift-1.jpg" alt="A starry blue sleeve with a gift card and a band sealed by a bear: Shhh... there's a secret inside. Open it only after this gift changes hands."></div><div><h3>It looks like a gift card</h3><p>It is one! But there's a bear on the seal, and he says no peeking until the gift changes hands.</p></div></div>
-<div class="step"><div class="pic"><img src="gift-2.jpg" alt="A card with a code to scan: You hold the secret now. Scan alone. Solve the puzzle. You may not say a word until the last gift is opened."></div><div><h3>Somebody steals it</h3><p>Now they hold the secret. They sneak off, scan the code and get to work. They may not say a word.</p></div></div>
-<div class="step"><div class="pic"><button class="lid"><img src="bear.svg" alt=""><span>Not until the last gift is opened!</span></button></div><div><h3>The last gift is opened</h3><p>Up goes the big card, and everybody finally gets to squeal at the same time.</p></div></div>
-</section>
+<main><section class="in scan"><div class="card"><b>Shhh...</b><img src="qr.svg" alt="QR code that opens the puzzles" width="260" height="260"><span>Scan me!</span></div><div><h2>It all starts with a scan</h2><p>Point your phone at the code. No app, no sign-up. Just you, your phone and a bear who won't talk.</p></div></section>
 <section id="locks"><div class="in"><h2>Three locks, no shortcuts</h2><p>The bear takes his job very seriously.</p>
 <div class="row" tabindex="0" role="region" aria-label="Puzzle screens">
-<figure><div class="ph"><img src="phone-1.jpg" alt="A numbered slide puzzle with one open square"></div><figcaption><b>Slide the picture</b>Fifteen pieces, one open square, one very patient bear.</figcaption></figure>
-<figure><div class="ph"><img src="phone-2.jpg" alt="A guessing game with rows of ornaments"></div><figcaption><b>Crack the codes</b>Hidden ornaments, in just the right order. Twice.</figcaption></figure>
-<figure><div class="ph"><img src="phone-3.jpg" alt="A coded message with a keyboard"></div><figcaption><b>Read the message</b>Every letter is pretending to be another one.</figcaption></figure>
+<figure><div class="ph"><img src="phone-1.jpg" alt="A slide puzzle with one open square"></div><figcaption><b>Slide the picture</b>Fifteen pieces and one open square.</figcaption></figure>
+<figure><div class="ph"><img src="phone-2.jpg" alt="Five holiday shapes to put in order"></div><figcaption><b>Line up the shapes</b>Five shapes, one right order.</figcaption></figure>
+<figure><div class="ph"><img src="phone-3.jpg" alt="A memory game with holiday cards"></div><figcaption><b>Find the pairs</b>Ten matches are hiding in there.</figcaption></figure>
 <figure><div class="ph"><button class="lid"><img src="bear.svg" alt=""><span>Solve all three to see</span></button></div><figcaption><b>Now you know</b>Shhh!</figcaption></figure></div></div></section></main>
 <footer><div class="in"><h2>Can you keep a secret?</h2><a class="btn" href="../">Prove it</a></div></footer>
 <script>{
