@@ -1,3 +1,3 @@
-# Shhh...
+# Puzzle race!
 
-Three little holiday puzzles that keep a secret.
+Three little holiday puzzles, one clock.
