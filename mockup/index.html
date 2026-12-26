@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shhh... the secret gift</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="bear.svg">
+<style>
+@font-face{font-family:Lil;src:url(lilita.woff2);font-display:swap}@font-face{font-family:Fre;src:url(fredoka.woff2);font-weight:600;font-display:swap}
+:root{--n:#1f2560;--y:#ffd257;--r:#c92a35;--l:#c6cdf7}*{box-sizing:border-box;min-width:0}
+body{margin:0;font:600 19px/1.45 Fre,system-ui,sans-serif;color:var(--n);background:var(--l);overflow-x:clip}
+h1,h2,h3{font-family:Lil,system-ui,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}h2{font-size:clamp(36px,6vw,54px)}h3{font-size:30px}p{margin:0;text-wrap:pretty}
+img{display:block;max-width:100%}.in{max-width:1080px;margin:auto;padding:64px 20px}
+.btn{display:inline-block;background:var(--y);color:var(--n);font:400 24px/1 Lil,system-ui,sans-serif;padding:18px 30px;border-radius:99px;text-decoration:none;box-shadow:0 6px 0 #d9a52c;transition:transform .12s,box-shadow .12s}.btn:hover{transform:translateY(-3px) rotate(-1.5deg)}.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #d9a52c}
+:focus-visible{outline:4px solid var(--r);outline-offset:4px}
+header{background:var(--n);color:#fff;position:relative;overflow:hidden;text-align:center}header .in{position:relative;z-index:1;padding:44px 20px 96px;display:flex;flex-direction:column;align-items:center;gap:18px}
+h1{font-size:clamp(76px,19vw,150px);color:var(--y)}header p{max-width:25em;font-size:21px}
+#bear{border:0;background:none;padding:0;cursor:pointer;width:min(56vw,270px);animation:bob 3.5s ease-in-out infinite}#bear img{width:100%}#bear.w img{animation:wig .5s}
+#say{min-height:1.5em;color:var(--y)}
+.s{position:absolute;color:var(--y);animation:tw 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}@keyframes wig{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}@keyframes tw{50%{opacity:.25;transform:scale(.7)}}
+.wave{display:block;width:100%;height:46px;margin-top:-45px;position:relative}
+.step{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;align-items:center;margin-top:56px}.step:nth-of-type(even) .pic{order:2}.step div:last-child{display:flex;flex-direction:column;gap:12px}
+.pic{position:relative;border-radius:34px;overflow:hidden;border:10px solid #fff;transform:rotate(-1.5deg);box-shadow:0 10px 0 #a4adec;transition:transform .25s;aspect-ratio:1}.step:nth-of-type(even) .pic{transform:rotate(1.5deg)}.pic:hover{transform:rotate(0)}.pic>img{width:100%}
+.lid{position:absolute;inset:0;width:100%;border:0;background:var(--n);color:var(--y);font:400 28px/1.1 Lil,system-ui,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px;transition:transform .6s cubic-bezier(.6,0,.3,1)}.lid img{width:45%}.open .lid{transform:translateY(-101%);visibility:hidden;transition:transform .6s cubic-bezier(.6,0,.3,1),visibility 0s .6s}
+#locks{background:var(--y)}#locks .in{padding-inline:0}#locks h2,#locks .in>p{padding-inline:20px}
+.row{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 20px 16px;scroll-padding:20px}.row figure{flex:0 0 min(70vw,238px);margin:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px}
+.ph{position:relative;border:9px solid #0d0f24;border-radius:34px;overflow:hidden;background:#1b2052;aspect-ratio:585/1155}.ph>img{width:100%}.ph .lid{font-size:23px}figcaption b{display:block;font:400 27px/1.1 Lil,system-ui,sans-serif}
+footer{background:var(--r);color:#fff;text-align:center}footer .in{display:flex;flex-direction:column;align-items:center;gap:24px}
+@media(max-width:720px){.s{opacity:.45;animation:none}.step{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}.in{padding-block:48px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div id="sky" aria-hidden="true"></div><div class="in">
+<button id="bear" aria-label="Boop the bear"><img src="bear.svg" alt="A bear in a Santa hat holding a finger to his lips" width="270" height="280"></button>
+<h1>Shhh...</h1><p>There's a gift in the pile that's hiding something. Only those who hold it may know its secret.</p><p id="say" aria-live="polite">Go on, boop the bear.</p><a class="btn" href="../">Play the puzzles</a></div></header>
+<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V26Q75 0 150 26T300 26 450 26 600 26 750 26 900 26 1050 26 1200 26V46Z" fill="#c6cdf7"/></svg>
+<main><section class="in"><h2>How the secret travels</h2>
+<div class="step"><div class="pic"><img src="gift-1.jpg" alt="A starry blue sleeve with a gift card and a band sealed by a bear: Shhh... there's a secret inside. Open it only after this gift changes hands."></div><div><h3>It looks like a gift card</h3><p>It is one! But there's a bear on the seal, and he says no peeking until the gift changes hands.</p></div></div>
+<div class="step"><div class="pic"><img src="gift-2.jpg" alt="A card with a code to scan: You hold the secret now. Scan alone. Solve the puzzle. You may not say a word until the last gift is opened."></div><div><h3>Somebody steals it</h3><p>Now they hold the secret. They sneak off, scan the code and get to work. They may not say a word.</p></div></div>
+<div class="step"><div class="pic"><button class="lid"><img src="bear.svg" alt=""><span>Not until the last gift is opened!</span></button></div><div><h3>The last gift is opened</h3><p>Up goes the big card, and everybody finally gets to squeal at the same time.</p></div></div>
+</section>
+<section id="locks"><div class="in"><h2>Three locks, no shortcuts</h2><p>The bear takes his job very seriously.</p>
+<div class="row" tabindex="0" role="region" aria-label="Puzzle screens">
+<figure><div class="ph"><img src="phone-1.jpg" alt="A 36-piece mixed-up picture puzzle"></div><figcaption><b>Fix the picture</b>36 pieces, all jumbled, plenty of them sideways.</figcaption></figure>
+<figure><div class="ph"><img src="phone-2.jpg" alt="A guessing game with rows of ornaments"></div><figcaption><b>Crack the codes</b>Hidden ornaments, in just the right order. Twice.</figcaption></figure>
+<figure><div class="ph"><img src="phone-3.jpg" alt="A coded message with a keyboard"></div><figcaption><b>Read the message</b>Every letter is pretending to be another one.</figcaption></figure>
+<figure><div class="ph"><button class="lid"><img src="bear.svg" alt=""><span>Solve all three to see</span></button></div><figcaption><b>Now you know</b>Shhh!</figcaption></figure></div></div></section></main>
+<footer><div class="in"><h2>Can you keep a secret?</h2><a class="btn" href="../">Prove it</a></div></footer>
+<script>{
+const sky=document.getElementById('sky'),bear=document.getElementById('bear'),say=document.getElementById('say'),lines=['Shhh!','I said shhh!','Nope. Not telling.','My lips are sealed.','Okay, that tickles.','Go solve the puzzles!'];let n=0;
+sky.innerHTML=Array.from({length:34},(_,i)=>`<svg class="s" viewBox="-1 -1 2 2" style="left:${i%2?79+i*i*7.3%19:1+i*i*5.9%17}%;top:${(i*61.8)%90}%;width:${10+i*7%20}px;animation-delay:-${i%7*.5}s"><path d="M0 -1Q.15 -.15 1 0 .15 .15 0 1 -.15 .15 -1 0 -.15 -.15 0 -1Z" fill="currentColor"/></svg>`).join('');
+bear.onclick=()=>{say.textContent=lines[n++%lines.length];bear.classList.remove('w');void bear.offsetWidth;bear.classList.add('w')};
+document.querySelectorAll('.lid').forEach(b=>{const t=b.querySelector('span'),no=['Nice try!','Nope!','Still nope.','Shhh!',t.textContent];let k=0;b.onclick=()=>{t.textContent=no[k++%no.length]}});
+}</script></body></html>
