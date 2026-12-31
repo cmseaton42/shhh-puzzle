@@ -35,7 +35,7 @@ dialog{border:0;border-radius:26px;background:#fffdf8;color:#1b2052;padding:24px
 <script>
 const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d'),COLS=8,ROWS=14,KEY='race2-4',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const DROP={colours:3,ice:14,high:8,pace:.6,seed:23}; // kinds of ornament, how many are frozen, how many rows they fill, seconds per row
-const NEWS=JSON.parse(decodeURIComponent(atob('JTVCJTIySXQlMjdzJTIwYSUyMGJveSUyMSUyMiUyQyUyMCUyMkpPTkFIJTIyJTJDJTIwJTIySm9uYWglMjBQZXl0b24lMjBTZWF0b24lMjIlMkMlMjAlMjJDb21pbmclMjBKdWx5JTIwMTIlMkMlMjAyMDI3JTIyJTVE'))),CUB=()=>document.getElementById('cub').innerHTML; // kept out of sight until each level is won
+const NEWS=JSON.parse(decodeURIComponent(atob('JTVCJTIySXQlMjdzJTIwYSUyMGJveSUyMSUyMiUyQyUyMCUyMkpPTkFIJTIyJTJDJTIwJTIySm9uYWglMjBNYW5uaW5nJTIwU2VhdG9uJTIyJTJDJTIwJTIyQ29taW5nJTIwSnVseSUyMDEyJTJDJTIwMjAyNyUyMiU1RA=='))),CUB=()=>document.getElementById('cub').innerHTML; // kept out of sight until each level is won
 // what changes with the level. Everything else is the same for everybody
 const LEVELS=[{name:'Easy',drop:{ice:8,high:6,pace:.85,seed:24},sky:{colours:4,rows:7,gifts:9,every:25},ice:{waves:[2,3,4],speed:[0,2.6,1.9,1.25]}},{name:'Medium',drop:{ice:14,high:8,pace:.6,seed:23},sky:{colours:5,rows:9,gifts:14,every:20},ice:{waves:[3,4,5],speed:[0,3.3,2.4,1.6]}},{name:'Hard',drop:{ice:20,high:9,pace:.42,seed:31},sky:{colours:5,rows:9,gifts:16,every:15},ice:{waves:[4,5,6],speed:[0,4.1,3,2]}}];
 const level=d=>{S.d=d;const l=LEVELS[d];Object.assign(DROP,l.drop);Object.assign(SKY,l.sky);Object.assign(ICE,l.ice)};
